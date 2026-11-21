@@ -1,0 +1,8 @@
+{
+  "student_number": "264329002",
+  "base_seed": 31028,
+  "python": 31028, "numpy": 31029, "torch": 31030,
+  "split": 31031, "outer_cv": 31032, "inner_cv": 31033, "random_search": 31034,
+  "final_init_seeds": [31028, 31128, 31228],
+  "primary_init_seed": 31028
+}

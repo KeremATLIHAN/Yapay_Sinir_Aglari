@@ -1,0 +1,16 @@
+{
+  "loss": "BCEWithLogitsLoss",
+  "max_epochs": 150,
+  "optimizers_compared": ["sgd", "adam", "adamw"],
+  "sgd_momentum": 0.9,
+  "early_stopping": {"active": true, "patience": 15, "restore_best_weights": true},
+  "early_stop_monitor_split": 0.15,
+  "lr_scheduler": {"type": "ReduceLROnPlateau", "factor": 0.5, "patience": 5, "min_lr": 1e-5},
+  "monitored_metric": "val_bce_loss",
+  "monitor_mode": "min",
+  "hp_selection_metric": "average_precision",
+  "default_threshold": 0.50,
+  "outer_folds": 3,
+  "inner_folds": 3,
+  "dev_test_split": 0.20
+}

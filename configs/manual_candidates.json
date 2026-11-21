@@ -1,0 +1,8 @@
+{
+  "M1": {"optimizer":"adamw","hidden_layers":[32],"scaler":"standard","lr":0.001,"weight_decay":1e-4,"batch_size":64,"dropout":0.0,"activation":"relu","scheduler":true,"momentum":null,"note":"Temel manuel konfigürasyon"},
+  "M2": {"optimizer":"adam","hidden_layers":[32],"scaler":"standard","lr":0.001,"weight_decay":1e-4,"batch_size":64,"dropout":0.0,"activation":"relu","scheduler":true,"momentum":null,"note":"Optimizer etkisi (Adam)"},
+  "M3": {"optimizer":"sgd","hidden_layers":[32],"scaler":"standard","lr":0.001,"weight_decay":1e-4,"batch_size":64,"dropout":0.0,"activation":"relu","scheduler":true,"momentum":0.9,"note":"Optimizer etkisi (SGD+Momentum)"},
+  "M4": {"optimizer":"adamw","hidden_layers":[32],"scaler":"minmax","lr":0.001,"weight_decay":1e-4,"batch_size":64,"dropout":0.0,"activation":"relu","scheduler":true,"momentum":null,"note":"Ölçekleme etkisi (MinMax)"},
+  "M5": {"optimizer":"adamw","hidden_layers":[64,32],"scaler":"standard","lr":0.001,"weight_decay":1e-4,"batch_size":64,"dropout":0.0,"activation":"relu","scheduler":true,"momentum":null,"note":"Mimari etkisi (64,32)"},
+  "M6": {"optimizer":"adamw","hidden_layers":[32],"scaler":"standard","lr":0.001,"weight_decay":1e-4,"batch_size":64,"dropout":0.0,"activation":"relu","scheduler":false,"momentum":null,"note":"Scheduler kapalı"}
+}

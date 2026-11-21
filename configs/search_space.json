@@ -1,0 +1,15 @@
+{
+  "optimizers": ["sgd","adam","adamw"],
+  "candidates_per_optimizer": 2,
+  "total_budget": 6,
+  "hidden_layers": [[16],[32],[64],[64,32],[128,64]],
+  "activation": ["relu","tanh"],
+  "lr_ranges": {"adam":[1e-4,1e-2],"adamw":[1e-4,1e-2],"sgd":[1e-3,1e-1]},
+  "lr_scale": "log",
+  "weight_decay": [0, 1e-5, 1e-4, 1e-3],
+  "batch_size": [32, 64, 128],
+  "scaler": ["standard","minmax","robust"],
+  "dropout": [0.0, 0.2],
+  "outlier_clipping": ["none","train_clip"],
+  "sgd_momentum": 0.9
+}
