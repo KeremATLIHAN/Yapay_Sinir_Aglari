@@ -1,0 +1,7 @@
+{
+  "target": "y",
+  "drop": ["duration"],
+  "numeric": ["age","campaign","pdays","previous","emp.var.rate","cons.price.idx","cons.conf.idx","euribor3m","nr.employed"],
+  "categorical": ["job","marital","education","default","housing","loan","contact","month","day_of_week","poutcome"],
+  "pdays_no_contact_value": 999
+}

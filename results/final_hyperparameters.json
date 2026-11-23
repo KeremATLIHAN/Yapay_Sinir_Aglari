@@ -1,0 +1,27 @@
+{
+  "final_candidate": "M5",
+  "config": {
+    "optimizer": "adamw",
+    "hidden_layers": [
+      64,
+      32
+    ],
+    "scaler": "standard",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "dropout": 0.0,
+    "activation": "relu",
+    "scheduler": true,
+    "momentum": null,
+    "note": "Mimari etkisi (64,32)"
+  },
+  "dev_inner_mean_ap": 0.4463692907851328,
+  "primary_init_seed": 31028,
+  "final_init_seeds": [
+    31028,
+    31128,
+    31228
+  ],
+  "decision_rule": "highest development inner-CV mean AP (pre-registered)"
+}
