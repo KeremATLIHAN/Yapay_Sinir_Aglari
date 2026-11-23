@@ -1,8 +1,8 @@
 # MLP ile Banka Pazarlama Sınıflandırması: EDA, Ön İşleme, Hiperparametre Optimizasyonu ve Nested Cross-Validation
 
-**Ders:** Yapay Sinir Ağları — Yüksek Lisans Ara Sınav Projesi
-**Öğrenci No:** 264329002 · **Temel seed:** 31028
-**Ortam:** Python 3.13, PyTorch 2.15 (Apple M4 Max / MPS), scikit-learn 1.9
+- **Ders:** Yapay Sinir Ağları — Yüksek Lisans Ara Sınav Projesi
+- **Öğrenci No:** 264329002 · **Temel seed:** 31028
+- **Ortam:** Python 3.13, PyTorch 2.15 (Apple M4 Max / MPS), scikit-learn 1.9
 
 ---
 
@@ -77,8 +77,13 @@ değişkenlerdedir: abone olanlarda `euribor3m` (2,15 ↔ 3,78) ve `nr.employed`
 yüksektir. Bu ilişkiler yalnızca hipotez üretmek için kullanılmış; özellik seçimi global
 olarak yapılmamıştır.
 
-**Şekiller:** Şekil 2 (sınıf dağılımı), Şekil 3 (sayısal dağılımlar/boxplot), Şekil 4
-(korelasyon matrisi) — hepsi `figures/` altında kodla üretilmiştir.
+![Şekil 2 — Development sınıf dağılımı](figures/fig_class_distribution.png)
+
+![Şekil 3 — Sayısal özelliklerin dağılımları](figures/fig_numeric_hist.png)
+
+![Şekil 3 (devamı) — Sayısal özellik boxplot'ları](figures/fig_numeric_box.png)
+
+![Şekil 4 — Sayısal özellik korelasyon matrisi (Pearson)](figures/fig_correlation_matrix.png)
 
 ## 4. Yöntem
 
@@ -176,6 +181,12 @@ olmadan beklenen gerçekçi banttadır. MLP, Logistic Regression'ı anlamlı bi�
 (fark SD içinde); manuel ve otomatik arama pratikte eşittir. Accuracy burada ayırt edici
 değildir: MLP'nin dış-kat accuracy'si (~0,90) Dummy'ye (~0,89) çok yakınken AP'si dört kat
 daha iyidir — bu, dengesiz veride accuracy'nin neden birincil metrik seçilmediğini gösterir.
+
+Manuel ve otomatik arama adaylarının development iç CV AP değerleri Şekil 9'da
+karşılaştırılmıştır: iki grup büyük ölçüde örtüşür; en iyi aday M5 hafifçe öne çıkar ve
+yüksek öğrenme oranlı SGD adayı R2 belirgin biçimde geride kalır.
+
+![Şekil 9 — Manuel (M) ve otomatik (R) arama adaylarının karşılaştırması](figures/fig_search_comparison.png)
 
 ## 7. Bağımsız Test
 
